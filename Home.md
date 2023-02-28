@@ -1,13 +1,13 @@
 ## Twitter-Bot Project Roadmap
 
 ### Milestone 1: MVP (Minimum Viable Product)
-- [x] Create a Twitter developer account and obtain API keys
+- [ ] Create a Twitter developer account and obtain API keys
 - [x] Implement basic functionality to authenticate with Twitter API
 - [x] Write code to retrieve and send tweets using Tweepy
-- [ ] Develop simple tweet generation algorithm
+- [x] Develop simple tweet generation algorithm
 
 ### Milestone 2: Enhancements
-- [ ] Implement scheduled tweeting functionality
+- [x] Implement scheduled tweeting functionality
 - [ ] Add support for multiple Twitter accounts
 - [ ] Add support for tweeting with images and videos
 - [ ] Implement sentiment analysis to ensure positive tweets only
